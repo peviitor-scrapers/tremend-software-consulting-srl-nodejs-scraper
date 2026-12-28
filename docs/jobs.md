@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, BLD LASCĂR CATARGIU, NR.47-53, ET.7 ŞI 10 |
 | Website | [https://tremend.com](https://tremend.com) |
 | Careers | [https://tremend.com/career/](https://tremend.com/career/) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (61)
 
-_Generated: 2026-12-27T12:59:33.445Z_
+_Generated: 2026-12-28T16:13:07.624Z_
 
 ### Data Engineer- Senior Associate- Financial Services
 
